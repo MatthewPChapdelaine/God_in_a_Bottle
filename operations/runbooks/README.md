@@ -8,6 +8,7 @@ Initial runbooks to add:
 
 - Service outage and global dialogue disable.
 - Harmful-output report triage and escalation.
+- Crisis-resource configuration and staffed human-handoff failure.
 - Credential exposure and rotation.
 - Mediation safety incident and global group-session disable.
 

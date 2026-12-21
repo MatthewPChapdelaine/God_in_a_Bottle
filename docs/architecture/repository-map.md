@@ -1,8 +1,10 @@
 # Repository map
 
-This scaffold separates platform presentation, shared behavior, curated
-knowledge, and operations. Directories are introduced with a README so the
-intended ownership is clear before implementation begins.
+This is a design catalogue, not a requirement to deploy many services. The
+first executable should be a single-process text prototype in
+`prototypes/text/`; the service folders below are future logical boundaries
+and must not become separate deployments until measurements justify that
+complexity.
 
 ```text
 .
@@ -14,6 +16,9 @@ intended ownership is clear before implementation begins.
 │   └── unity/                 First-party Unity experience
 ├── worlds/
 │   └── vrchat/                VRChat world and Udon adapter
+├── prototypes/
+│   └── text/                  Minimal single-process research prototype
+│       └── scenarios/         Synthetic prototype inputs
 ├── services/
 │   ├── experience-api/        Client-facing boundary
 │   ├── dialogue-orchestrator/ Turn coordination and context
@@ -33,6 +38,8 @@ intended ownership is clear before implementation begins.
 ├── docs/
 │   ├── architecture/          System boundaries and design constraints
 │   ├── decisions/             Accepted and proposed design records
+│   ├── research/              Methods, voice, and source-note review
+│   ├── licensing-and-distribution.md  Third-party and platform review
 │   └── roadmap.md             Incremental delivery plan
 ├── operations/
 │   ├── runbooks/              Operational response procedures
@@ -49,14 +56,16 @@ intended ownership is clear before implementation begins.
 - Platform folders translate native input/output to shared contracts; they do
   not fork dialogue policy.
 - Services own business behavior behind explicit contracts; services do not
-  depend on Unity or VRChat SDK types.
+  depend on Unity or VRChat SDK types. For the MVP, implement these as
+  modules in one process rather than separate network services.
 - `packages/contracts` is the only shared wire-format source. Keep it
   platform-neutral and version changes deliberately.
 - `content/sources` records provenance and permissions; only reviewed material
   may enter `content/curated`.
 - The silence controller gates generation on attributable evidence; it never
   infers a participant's beliefs or mental state.
-- An excerpt or abstention response does not invoke the model gateway.
+- An excerpt or abstention response does not invoke the model gateway; a
+  source conflict is handled by a cited comparative response.
 - Editorial governance records scope and disagreement but does not claim to
   speak for an entire religious, philosophical, or cultural tradition.
 - Mediation is an explicit group feature with participant consent, not an
@@ -64,7 +73,7 @@ intended ownership is clear before implementation begins.
 - Tests cover observable guarantees at boundaries, especially policy,
   degradation, and platform constraints.
 - Infrastructure definitions and environment-specific configuration are
-  intentionally deferred until a deployment target is selected.
+  intentionally deferred until a measured need and deployment target exist.
 
 ## Naming and implementation conventions
 

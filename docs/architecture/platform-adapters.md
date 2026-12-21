@@ -28,11 +28,22 @@ VRChat SDK and Udon/UdonSharp patterns. The world owns in-world affordances,
 participant-facing disclosure, and rendering. It does not host a general
 purpose model runtime.
 
-Before implementing live dialogue, verify the current SDK and platform rules
-for outbound requests, URL allowlisting, request/response methods and size,
-rate limits, user-generated URLs, and world review requirements. Do not assume
-the VRChat runtime can use the same network client as a standalone Unity
-application.
+The [current VRChat String Loading documentation](https://creators.vrchat.com/worlds/udon/string-loading/)
+describes `VRCStringDownloader.LoadUrl(VRCUrl, UdonBehaviour)`, one string
+download every five seconds, a queue, and a default trusted-URL list. A URL
+outside that list depends on the participant's **Allow Untrusted URLs**
+setting. These constraints make low-latency interactive dialogue uncertain.
+This page was checked on 2026-12-21; revalidate it against the SDK version
+used for any implementation.
+The documentation does not establish that user-entered or dynamically
+constructed URLs are required or supported, so verify those details with a
+small SDK proof of concept rather than assuming either behavior.
+
+Do not put participant text, identifiers, or secrets in URLs or query
+parameters, which can be retained in logs. Do not assume arbitrary HTTP
+methods or the same network client available to a standalone Unity app.
+Re-check current SDK and world-review requirements before implementation and
+release.
 
 Design the adapter around a capability check:
 
@@ -42,9 +53,10 @@ Design the adapter around a capability check:
    or a clear unavailable interaction; do not silently switch to an
    unapproved proxy or collect participant data elsewhere.
 
-The first VRChat milestone is a technical feasibility spike and policy review.
-Its outcome should be recorded as an architecture decision before choosing a
-production transport.
+The first VRChat milestone is a technical feasibility spike after the
+single-process text prototype and controlled group study. Its outcome should
+be recorded as an architecture decision before choosing a production
+transport.
 
 Public visibility does not grant permission to create a group dialogue or
 share one participant's input with another. In-world mediation needs a clear

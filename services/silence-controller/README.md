@@ -18,7 +18,12 @@ belief or emotional state.
   disputes before calling the model gateway.
 - Require verifiable source references for each factual claim presented as
   sourced.
-- Preserve conflicting interpretations when they are material.
+- When reviewed sources conflict, return a comparative synthesis that
+  identifies each position and cites its sources; conflict alone is not a
+  reason to abstain.
+- Abstain when no relevant verified evidence supports an answer or policy
+  requires withholding. Return `unavailable` for retrieval or policy
+  dependency failures.
 - Fail closed when evidence checks or policy dependencies are unavailable.
 - Return an explicit mode and reason category to the client; never return an
   unexplained empty response.

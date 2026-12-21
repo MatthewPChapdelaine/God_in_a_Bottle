@@ -10,10 +10,11 @@
   human editorial review, and consent-based group mediation. Do not infer
   beliefs or emotional state, claim doctrinal authority, force consensus, or
   use hidden agent hierarchies to route participants.
-- **Consequences:** The first release abstains when it cannot ground a
-  response; lens coverage is limited and disclosed; group mediation is
-  deferred until consent and privacy controls are tested. This preserves
-  disagreement but requires editorial capacity and more explicit UI.
+- **Consequences:** The first release presents source-backed disagreement
+  comparatively, and abstains only when a successful search finds no relevant
+  evidence or policy requires withholding. Retrieval outages are reported as
+  unavailable. Lens coverage is limited and disclosed; group mediation is
+  deferred until consent and privacy controls are tested.
 - **Validation:** Review the lens and source process with knowledgeable
   participants from each included scope; test citation integrity, abstention,
   consent withdrawal, branch privacy, and failure behavior before public use.

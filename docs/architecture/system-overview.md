@@ -44,7 +44,9 @@ reality.
 ```
 
 The diagram describes logical boundaries, not a commitment to a particular
-cloud provider, transport, model vendor, or deployment topology.
+cloud provider, transport, model vendor, or deployment topology. In the MVP,
+these responsibilities live in one local process; there is no separately
+deployed Experience API or microservice layer.
 
 ## Responsibilities
 
@@ -89,9 +91,9 @@ proximity into a shared conversation.
 
 - A timeout, unavailable model, or unavailable retrieval service must not be
   presented as a successful answer.
-- If a required source is missing, conflicting, or insufficient, the
-  silence-controller outcome is an explicit abstention or a permitted source
-  excerpt—not an uncited paraphrase or an empty, unexplained response.
+- If sources conflict, return a cited comparative synthesis. If relevant
+  reviewed evidence is missing or insufficient, return an explicit
+  abstention—not an uncited paraphrase or an empty, unexplained response.
 - The client should show a short unavailable state and offer a non-generative
   fallback or retry.
 - Safety-service failure is fail-closed for generated dialogue.
@@ -104,7 +106,8 @@ proximity into a shared conversation.
 
 ## Initial delivery boundary
 
-The first increment remains a text-only, ephemeral, single-participant Unity
-prototype. Evidence-gated abstention and explicit lens selection are core
-requirements; group mediation and VRChat remain separate feasibility steps.
+The first increment is a text-only, ephemeral, single-process prototype.
+Evidence-gated responses and explicit lens selection are core requirements;
+Unity comes after the text interaction is evaluated, and group mediation and
+VRChat remain separate feasibility steps.
 See the [roadmap](../roadmap.md).

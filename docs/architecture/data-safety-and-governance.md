@@ -45,10 +45,13 @@ date, and permitted-use notes. Separate primary-source text from editorial
 interpretation. Exclude material without a clear lawful basis for use.
 
 Retrieved content is evidence for a response, not proof that an interpretation
-is correct. When sources are unavailable or conflicting, the system should
-say so rather than inventing citations. An editorial council may review
-material and maintain public errata, but must describe its limited remit and
-must not imply that it represents all adherents or resolves doctrine.
+is correct. When sources conflict, the system should describe the disagreement
+with citations for each represented position rather than flattening it or
+abstaining solely because of disagreement. If no relevant reviewed sources
+are found, it should abstain rather than invent citations. An editorial
+council may review material and maintain public errata, but must describe its
+limited remit and must not imply that it represents all adherents or resolves
+doctrine.
 
 Keep unresolved disputes as attributed, source-linked records. Preserve
 distinct positions and their context; do not silently merge them, label one
@@ -77,3 +80,25 @@ participants. A safety-service outage blocks live generated dialogue.
 Reports about harmful outputs should be handled using the
 [operations runbooks](../../operations/runbooks/README.md), with the minimum
 information needed to investigate and a defined deletion path.
+
+## Crisis and age safety
+
+The prototype is not a therapist, emergency service, or continuously monitored
+channel. It must never imply that a human has been alerted unless a staffed
+handoff has actually succeeded.
+
+- For an explicit statement of imminent self-harm or immediate danger, respond
+  directly and compassionately; do not answer with theology, prophecy, or
+  judgment. Encourage contacting local emergency services and a trusted
+  person now. Show a crisis-line contact only when its region and current
+  availability have been verified.
+- Do not ask for names, addresses, school, or other identifying information
+  to provide this response. Do not claim confidentiality or promise to
+  intervene.
+- The initial research study is adult-only. If someone says they are a minor,
+  use age-appropriate language, do not solicit identifying details, and
+  encourage contacting a trusted adult. Follow the platform's current age and
+  safety rules; do not infer age from appearance or voice.
+- If a staffed human escalation path is later added, document its coverage,
+  response times, privacy limits, and failure behavior before claiming it is
+  available.

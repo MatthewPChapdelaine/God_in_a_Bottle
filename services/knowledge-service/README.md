@@ -22,8 +22,9 @@ distinguishable from an empty result.
 
 Do not create a synthetic “totality” by implying comprehensive coverage.
 Represent incompatible positions with their own sources and scope; the Canon
-layer does not settle disputes. A missing source must remain missing rather
-than being filled from model memory.
+layer does not settle disputes. A conflict should be returned as comparative
+evidence, not treated as an empty result. A missing source must remain missing
+rather than being filled from model memory.
 
 See [content governance](../../docs/architecture/data-safety-and-governance.md)
 and the [interpretive-lens policy](../../docs/architecture/interpretive-lenses-and-evidence.md).

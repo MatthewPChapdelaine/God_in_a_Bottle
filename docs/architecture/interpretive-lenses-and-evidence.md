@@ -33,17 +33,24 @@ one of these outcomes:
 
 1. **Cited synthesis:** permitted only when relevant, reviewed evidence
    supports the response and every factual source claim can be validated.
+   When sources materially disagree, the synthesis presents the distinct
+   positions side by side with citations and scope; disagreement alone is not
+   a reason to abstain.
 2. **Source excerpt:** return a permitted excerpt with attribution when
-   synthesis is not appropriate but a source itself is useful. Do not ask the
-   model to paraphrase it.
+   the participant requests an excerpt or quoting is more faithful than
+   synthesis. Do not ask the model to reproduce or paraphrase the source.
 3. **Visible abstention:** state that the system cannot provide a grounded
-   answer, optionally explaining whether evidence is missing, conflicting, or
-   outside the selected scope.
+   answer because no relevant reviewed evidence was found, the evidence does
+   not support the requested claim, or safety policy requires withholding.
 
 Abstention is not a blank response. The UI must communicate the result and
 allow the participant to retry, change the selected scope, or leave. Silence
 may be used as an aesthetic presentation after that notice, but never to hide
 a service error or make an unexplained empty response appear intentional.
+
+A retrieval outage is an **unavailable** result, not an abstention and not
+evidence that no sources exist. A disagreement is evidence to present, not a
+failure to be smoothed over.
 
 ## Turn order
 
@@ -55,9 +62,9 @@ a service error or make an unexplained empty response appear intentional.
 6. Validate output safety and citation-to-source integrity.
 7. Return the response mode, sources, and uncertainty metadata to the client.
 
-When evidence thresholds are not yet calibrated, prefer abstention over
-invented confidence scores. A retrieval outage is an operational failure, not
-proof that no source exists; return a clear unavailable state instead.
+Do not invent numeric confidence scores. Require a verified source record and
+exact locator for each displayed citation. Until a source has been verified,
+it cannot support a generated factual claim.
 
 ## Editorial governance
 

@@ -17,5 +17,7 @@ tests/
 
 Test properties, not exact generated prose. Cover explicit failures,
 timeouts, safety-service unavailability, session expiry, citation integrity,
-and stop/clear controls. Do not use real participant conversations as fixtures
-without a documented lawful basis and privacy review.
+conflicting-source comparison, source-missing abstention, crisis and
+minor-disclosure handling, and stop/clear controls. Do not use real
+participant conversations as fixtures without a documented lawful basis and
+privacy review.

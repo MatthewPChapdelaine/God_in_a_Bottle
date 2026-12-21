@@ -8,4 +8,7 @@ for any mediated exchange.
 
 Keep Unity-specific and VRChat-specific constraints separate. Revalidate
 VRChat SDK and policy assumptions against current official documentation
-before each release candidate.
+before each release candidate. The VRChat feasibility spike should verify the
+documented string-download rate and trusted-URL behavior under the exact SDK
+version, and must not depend on user-entered URLs or untrusted-URL settings
+without explicit review.

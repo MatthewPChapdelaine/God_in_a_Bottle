@@ -11,6 +11,12 @@ are contributors to a reviewed workflow, not trusted production operators.
   direct deployment access.
 - Require a human review for changes to safety policy, retention, public
   disclosures, model routing, corpus sources, or platform networking.
+- Require domain review for source citations and scholarly/theological
+  attributions; generated model output is not evidence.
+- Require privacy/safety review for crisis copy, minor handling, and any human
+  escalation or age-related feature.
+- Require a licensing review before adding SDKs, translations, source
+  material, or distributable client/world assets.
 - Require review by appropriately scoped human editors for interpretive-lens
   definitions, source inclusion, public errata, and dispute records. Do not
   treat automated agents as a magisterium or as representatives of a
@@ -34,6 +40,8 @@ are contributors to a reviewed workflow, not trusted production operators.
 - Verify Unity/VRChat policy implications when a platform adapter changes.
 - Confirm that new perspectives are explicitly selected and that mediation
   requires consent from everyone included.
+- Confirm that unresolved-source conflicts are presented comparatively and
+  that retrieval outages are not mislabeled as abstentions.
 
 ## Automation
 

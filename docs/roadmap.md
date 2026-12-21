@@ -1,80 +1,73 @@
 # Roadmap
 
-This roadmap sequences the thesis into reviewable increments. It is a
-proposal, not a commitment to a vendor or deployment platform.
+The research goal is an expressive public encounter with a bounded, cited
+archive of human thought about the divine. The MVP tests whether that encounter
+is understandable and useful; it does not attempt to encode “all literature”
+or build an autonomous celestial hierarchy.
 
-## 0. Architecture and feasibility
+## 0. Clean research foundation
 
-- [x] Establish Unity and VRChat as the target presentation platforms.
-- [x] Define service boundaries, safety defaults, and repository ownership.
-- [x] Incorporate explicit interpretive lenses, evidence-gated abstention,
-  editorial governance, and consent-based mediation into the design.
-- [ ] Verify current VRChat SDK/network capabilities and applicable policies.
-- [ ] Select an initial backend and transport after the platform spike.
-- [ ] Review the proposed editorial remit, evidence thresholds, and mediation
-  consent model with people knowledgeable in the included traditions.
+- Establish a verified source-record format and a small, rights-checked
+  public-domain corpus.
+- Finalize the sample voice, visible AI/simulation disclosure, and safety
+  responses before participant testing.
+- Obtain ethics review and define adult-only initial research procedures.
+- Keep the root README as the repository landing page; treat raw update
+  documents as source notes, not canonical technical requirements.
 
-**Exit:** accepted decisions exist for transport, session security, data
-retention, source admission, response modes, and the VRChat live-dialogue
-feasibility outcome.
+**Exit:** every test source has an edition, exact locator, rights status, and
+human verification record; research materials distinguish evidence from
+interpretation.
 
-## 1. Private Unity prototype
+## 1. Single-process text prototype
 
-- Implement a text-only Unity interaction adapter.
-- Implement ephemeral session and dialogue contracts.
-- Build a minimal orchestrator, input/output safety checks, and provider
-  gateway.
-- Define source-backed response modes and visible abstention behavior before
-  enabling open-ended model answers.
-- Use a small, licensed, human-reviewed source set; otherwise keep the
-  prototype to authored scenarios and abstain from unsupported claims.
-- Validate clear fictional framing, stop/clear controls, and failure states.
+- Build one small script/process with local modules for retrieval,
+  evidence-aware responses, safety, and source display.
+- Use a tiny source set rather than comprehensive corpus ingestion.
+- When sources conflict, present the disagreement with verified citations;
+  abstain only when a successful search finds no relevant evidence or the
+  evidence does not support the requested claim. Report retrieval outages as
+  unavailable, not as abstention.
+- Keep sessions ephemeral, avoid external services, and do not retain raw
+  conversation by default.
+- Validate the ten sample exchanges with synthetic prompts and focused
+  human review.
 
-**Exit:** focused boundary and conversation scenarios pass in a private test
-environment; no raw conversation persistence is enabled.
+**Exit:** source excerpts are exact, generated claims link to verified
+records, conflicting sources remain visible, and crisis/age-safety cases use
+the documented safe response.
 
-## 2. VRChat feasibility spike
+## 2. Small, private group study
 
-- Build an isolated world interaction using supported SDK patterns.
-- Test request size, rate, latency, and response rendering under current
-  platform constraints.
-- Review public-participant disclosures and policy requirements.
-- Choose live dialogue only if the transport is approved and supportable;
-  otherwise document the authored fallback.
+- After individual behavior is stable, test a consent-based shared exchange
+  in a controlled text environment.
+- A platform such as Discord is only an option after its API, privacy,
+  moderation, age, and retention terms are reviewed; it is not an MVP
+  dependency.
+- Measure source comprehension and participant control, not belief change or
+  perceived supernatural authority.
 
-**Exit:** a decision record captures results, limitations, and go/no-go.
+**Exit:** participants understand the entity is simulated, can distinguish
+source from synthesis, and can decline or leave without penalty.
 
-## 3. Canon, lenses, and editorial governance
+## 3. Unity and VRChat feasibility
 
-- Establish source provenance, licensing, review, and removal workflow.
-- Define a limited, human-reviewed set of opt-in interpretive lenses.
-- Add retrieval with traceable citations and an unresolved-dispute registry.
-- Publish an errata process and editorial remit that does not claim
-  representation of an entire tradition.
-- Maintain a versioned set of dialogue, safety, and regression scenarios.
-- Evaluate factuality, refusal behavior, latency, accessibility, and cost.
+- Add a Unity presentation adapter after the text interaction demonstrates
+  value.
+- Verify current VRChat SDK behavior and policy in a small isolated spike.
+- Account for the documented `VRCStringDownloader` rate limit and trusted URL
+  behavior; do not assume it supports low-latency interactive API traffic.
+- Record a go/no-go for live VRChat dialogue; retain an authored fallback.
 
-**Exit:** corpus and policy changes are auditable and regression-tested.
+**Exit:** a tested transport, privacy model, and platform approval path exist.
 
-## 4. Consent-based group mediation
+## 4. Expand only when justified
 
-- Prototype shared exchanges only after the single-participant path is stable.
-- Require explicit consent, participant-visible audience scope, and
-  independent leave/decline controls.
-- Evaluate summaries for attribution, balance, and preservation of
-  disagreement.
-- Use transparent moderation and human escalation; do not use hidden
-  ideological routing or model-agent hierarchies to govern participants.
+- Add new source collections and lenses through rights and editorial review.
+- Add deployable service boundaries only when measured load, reliability, or
+  security requirements justify extraction from the single process.
+- Consider richer public mediation only after the private group study and
+  moderation plan succeed.
 
-**Exit:** group behavior is tested with synthetic scenarios and approved by
-privacy, safety, and platform reviewers.
-
-## 5. Controlled public pilot
-
-- Complete privacy, security, and platform reviews.
-- Add operational monitoring without retaining raw dialogue by default.
-- Publish incident, abuse-report, and data-deletion procedures.
-- Roll out gradually with a rollback and disable mechanism.
-
-**Exit:** named owners, operational readiness, and explicit approval for the
-pilot population and platforms.
+**Exit:** each expansion has an evaluation result, named owner, maintenance
+plan, and a documented reason it belongs in the project.

@@ -11,3 +11,6 @@ Future pull request templates should prompt contributors to state:
 - Required platform, safety, privacy, or architecture reviews.
 - Whether response-mode, source-citation, lens-selection, or group-consent
   behavior changed, and which synthetic scenarios cover it.
+- Whether crisis/minor-safety behavior or human escalation changed.
+- Rights and compatibility review for any new texts, translations, SDKs, or
+  platform assets.
