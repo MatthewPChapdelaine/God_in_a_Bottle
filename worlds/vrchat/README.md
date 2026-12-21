@@ -21,6 +21,11 @@ provider keys, private endpoints, or participant conversation archives in the
 world package. Establish a local authored fallback before attempting live
 dialogue.
 
+Make response modes and source attributions legible in-world, within platform
+constraints. A public instance does not automatically opt participants into a
+shared conversation; mediation needs a separate consent flow and a way to
+leave. Do not infer beliefs or emotional state from avatar, voice, or behavior.
+
 Before connecting a service, complete the platform feasibility and policy
 review in [Platform adapters](../../docs/architecture/platform-adapters.md)
 and capture the outcome in an

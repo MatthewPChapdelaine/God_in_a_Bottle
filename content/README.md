@@ -9,7 +9,9 @@ until permission and handling have been reviewed.
 ```text
 content/
 ├── sources/       Source register, provenance, and rights records
-└── curated/       Reviewed summaries or excerpts permitted for use
+├── curated/       Reviewed summaries or excerpts permitted for use
+├── traditions/    Scoped, reviewed interpretive lenses
+└── disputes/      Attributed unresolved disagreements
 ```
 
 Each source record should capture title, creator, source URL or archive
@@ -19,3 +21,6 @@ their license explicitly permits repository distribution.
 
 Generated summaries require attribution and review; they do not inherit
 permission merely because a model produced them.
+
+Lens and dispute metadata live in separate directories so a participant's
+selected perspective cannot rewrite source provenance or erase disagreement.

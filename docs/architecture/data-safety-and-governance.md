@@ -10,7 +10,13 @@ responses are authoritative truth.
   live response.
 - Do not claim consciousness, divinity, privileged access to truth, or a
   relationship with the participant.
+- Present religious, philosophical, and cultural interpretations as scoped
+  perspectives, not as one universal or officially endorsed doctrine.
+- Let participants select or change a perspective themselves. Do not infer
+  their beliefs, emotional state, vulnerability, or tradition from speech or
+  behavior to personalize doctrine.
 - Distinguish retrieved source material from generated interpretation.
+- Make citations, source limitations, disagreement, and abstention visible.
 - Provide a way to stop, clear the current session, and leave.
 - Avoid pressuring participants to disclose identity, beliefs, trauma, or
   other sensitive details.
@@ -32,7 +38,7 @@ Any deviation requires a documented purpose, privacy review, retention period,
 access controls, and participant disclosure. VRChat identifiers, voice data,
 transcripts, and world-presence data are not collected by default.
 
-## Knowledge governance
+## Knowledge and editorial governance
 
 Each source must have an owner, provenance, rights/permission record, review
 date, and permitted-use notes. Separate primary-source text from editorial
@@ -40,7 +46,27 @@ interpretation. Exclude material without a clear lawful basis for use.
 
 Retrieved content is evidence for a response, not proof that an interpretation
 is correct. When sources are unavailable or conflicting, the system should
-say so rather than inventing citations.
+say so rather than inventing citations. An editorial council may review
+material and maintain public errata, but must describe its limited remit and
+must not imply that it represents all adherents or resolves doctrine.
+
+Keep unresolved disputes as attributed, source-linked records. Preserve
+distinct positions and their context; do not silently merge them, label one
+as the system's revealed truth, or treat a model-generated consensus as
+editorial approval. See [interpretive lenses and evidence](interpretive-lenses-and-evidence.md).
+
+## Public group interaction
+
+Public presence is not consent to have a conversation analyzed, routed, or
+shared. Group mediation requires an explicit opt-in, clear notice about who
+can hear or see the exchange, and an independent leave/decline control.
+Summaries must distinguish each participant's stated position from editorial
+interpretation.
+
+Do not use hidden agent hierarchies or esoteric classifications to diagnose,
+rank, punish, or route participants. Handle disruption through the same
+transparent safety policy and human moderation path used elsewhere. See
+[public mediation](public-mediation.md).
 
 ## Safety lifecycle
 

@@ -9,3 +9,5 @@ Future pull request templates should prompt contributors to state:
 - Confirmation that no secrets, personal data, or unlicensed material were
   added.
 - Required platform, safety, privacy, or architecture reviews.
+- Whether response-mode, source-citation, lens-selection, or group-consent
+  behavior changed, and which synthetic scenarios cover it.

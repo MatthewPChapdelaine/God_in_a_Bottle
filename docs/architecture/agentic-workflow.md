@@ -11,6 +11,12 @@ are contributors to a reviewed workflow, not trusted production operators.
   direct deployment access.
 - Require a human review for changes to safety policy, retention, public
   disclosures, model routing, corpus sources, or platform networking.
+- Require review by appropriately scoped human editors for interpretive-lens
+  definitions, source inclusion, public errata, and dispute records. Do not
+  treat automated agents as a magisterium or as representatives of a
+  tradition.
+- Do not let agents infer participant beliefs or emotional state, decide
+  theological disputes, or independently route public participants.
 - Require a second review for changes that affect more than one service
   boundary.
 - Keep generated code and generated research claims subject to the same tests
@@ -26,6 +32,8 @@ are contributors to a reviewed workflow, not trusted production operators.
 - Record an architecture decision when changing a boundary or accepted
   constraint.
 - Verify Unity/VRChat policy implications when a platform adapter changes.
+- Confirm that new perspectives are explicitly selected and that mediation
+  requires consent from everyone included.
 
 ## Automation
 

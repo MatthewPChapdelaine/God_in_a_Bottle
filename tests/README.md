@@ -9,6 +9,7 @@ than implementation details.
 tests/
 ├── conversations/   Reviewed prompts and expected behavioral properties
 ├── integration/     Contract and service-boundary tests
+├── mediation/       Consent, attribution, and branch-privacy scenarios
 └── platform/
     ├── unity/       Client acceptance and offline behavior
     └── vrchat/      SDK feasibility and world interaction checks

@@ -9,5 +9,6 @@ Initial runbooks to add:
 - Service outage and global dialogue disable.
 - Harmful-output report triage and escalation.
 - Credential exposure and rotation.
+- Mediation safety incident and global group-session disable.
 
 Do not copy raw participant conversations into incident tickets by default.

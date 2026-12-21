@@ -12,6 +12,9 @@ The project begins with two presentation targets:
 The architecture keeps dialogue, model access, knowledge retrieval, and safety
 controls outside the presentation clients. Unity and VRChat are adapters over
 shared service contracts, not separate copies of the entity's behavior.
+The updated design adds evidence-gated response modes, user-selected
+interpretive lenses, editorial governance for the source library, and
+consent-based public mediation.
 
 ## Project status
 
@@ -26,8 +29,11 @@ current platform policies and SDK capabilities before implementation.
 - [Repository map](docs/architecture/repository-map.md)
 - [Platform adapters](docs/architecture/platform-adapters.md)
 - [Data safety and governance](docs/architecture/data-safety-and-governance.md)
+- [Interpretive lenses and evidence](docs/architecture/interpretive-lenses-and-evidence.md)
+- [Public mediation](docs/architecture/public-mediation.md)
 - [Agentic workflow](docs/architecture/agentic-workflow.md)
 - [Roadmap](docs/roadmap.md)
+- [Update Document 1](<God_in_a_Bottle_Update_Document_ 1.md>)
 - [Thesis](Thesis%20Document_%20Digital%20Deities%20and%20Autonomous%20Conceptual%20Entities%20in%20Virtual%20Environments.md)
 
 ## Guiding principles
@@ -40,6 +46,9 @@ current platform policies and SDK capabilities before implementation.
 4. Keep the core dialogue behavior consistent across Unity and VRChat.
 5. Make unavailable services fail safely, with a clear in-world fallback.
 6. Treat platform policy and accessibility as architectural requirements.
+7. Let participants explicitly choose a perspective; do not infer beliefs or
+   emotional state to personalize theological content.
+8. Ground generated synthesis in reviewed sources and make abstention visible.
 
 ## Contributing
 

@@ -10,8 +10,8 @@ reality.
 ## Context
 
 ```text
- Participant
-   | voice / text / presence
+ Participant(s)
+   | text / explicit lens choice / optional group consent
    v
  Unity client                 VRChat world
  (first-party adapter)        (Udon-compatible adapter)
@@ -22,12 +22,25 @@ reality.
           Experience API boundary
                     |
          Dialogue orchestrator
-          /         |          \
-         v          v           v
-   Safety policy  Knowledge   Model gateway
-                  service
-                    |
-              Curated sources
+       /       |          |          \
+      v        v          v           v
+ Safety    Knowledge/  Silence     Mediation
+ policy    Canon       controller coordinator
+              |             |
+              v             v
+          Curated sources  Response mode
+                \          /
+                 v        v
+                  Model gateway
+                       |
+              Output validation
+                       |
+             citations / excerpt /
+              visible abstention
+
+ Editorial governance
+       | source review, errata, unresolved disputes
+       +---------------------> Knowledge/Canon
 ```
 
 The diagram describes logical boundaries, not a commitment to a particular
@@ -40,44 +53,58 @@ cloud provider, transport, model vendor, or deployment topology.
 | Unity client | Input, avatar and scene presentation, accessibility controls, connection state | Provider credentials, authoritative safety policy |
 | VRChat world | In-world interaction and rendering using supported SDK capabilities | Secrets, unrestricted backend logic, independent model prompts |
 | Experience API | Client authentication or anonymous session setup, request validation, quotas, transport adaptation | Long-lived conversation policy |
-| Dialogue orchestrator | Turn lifecycle, context assembly, safety and retrieval coordination | Direct platform rendering |
+| Dialogue orchestrator | Turn lifecycle, explicit lens handling, evidence and response-mode coordination | Direct platform rendering |
 | Safety service | Input/output checks, refusal decisions, escalation and policy versioning | Model-provider credentials |
-| Knowledge service | Retrieval from approved, attributed material | Unreviewed ingestion or user-generated claims treated as fact |
+| Knowledge service / Canon layer | Retrieval of approved, attributed sources and documented disagreement | Unreviewed ingestion or user-generated claims treated as fact |
+| Silence controller | Evidence-based choice among sourced synthesis, source excerpt, and visible abstention | Doctrinal judgment, hidden user profiling, or model generation |
+| Editorial governance | Source review, errata, scoped interpretive profiles, and unresolved-dispute records | Claiming authority to represent an entire tradition |
+| Mediation coordinator | Consent-based turn-taking and neutral summaries for public group interactions | Truth arbitration, coercive consensus, or hidden ideological routing |
 | Model gateway | Provider abstraction, timeouts, model configuration and cost limits | Client identity or platform-specific UI |
 
 ## Dialogue turn
 
-1. The client creates a short-lived session and submits one text turn with a
-   request identifier.
+1. The client creates a short-lived session. Any interpretive lens is selected
+   explicitly by the participant; group mediation additionally requires
+   consent from the participants involved.
 2. The experience boundary validates the payload, applies rate limits, and
    forwards it to the orchestrator.
-3. The orchestrator checks the input with the safety service, retrieves
-   relevant approved material when appropriate, and asks the model gateway for
-   a response.
-4. The output is checked before it is returned. Any citations or source
-   references are included only when retrieval can support them.
-5. The client renders the response and exposes controls to stop, clear, or
-   leave the interaction.
+3. The orchestrator checks input with the safety service and obtains
+   attributable evidence from the Canon layer. It preserves relevant
+   disagreement instead of blending incompatible claims into a single
+   authoritative voice.
+4. The silence controller evaluates source coverage and policy, then chooses a
+   cited synthesis, a source excerpt, or a visible abstention. It does not
+   infer beliefs or emotional state. The model gateway is called only for an
+   allowed synthesis; excerpts are served from reviewed source text.
+5. Output safety and citation checks run before the result is returned. The
+   client shows the response mode and sources and exposes controls to stop,
+   clear, or leave.
 
-Voice transcription, streaming responses, persistent memory, and cross-session
-identity are out of the initial scope. Add them only through reviewed
-decisions.
+Voice transcription, streaming responses, persistent memory, and
+cross-session identity remain out of the initial scope. Group mediation is a
+separate opt-in capability and must not silently turn ordinary public
+proximity into a shared conversation.
 
 ## Failure behavior
 
 - A timeout, unavailable model, or unavailable retrieval service must not be
   presented as a successful answer.
+- If a required source is missing, conflicting, or insufficient, the
+  silence-controller outcome is an explicit abstention or a permitted source
+  excerpt—not an uncited paraphrase or an empty, unexplained response.
 - The client should show a short unavailable state and offer a non-generative
   fallback or retry.
 - Safety-service failure is fail-closed for generated dialogue.
 - Session expiry or transport loss must not silently replay a participant's
   message.
+- Mediation failure must not expose one participant's private branch to
+  another; each participant can leave or decline mediation independently.
 - Platform-specific adapters may provide a clearly labeled authored fallback
   when live dialogue is unavailable.
 
 ## Initial delivery boundary
 
-The first increment is a text-only, ephemeral dialogue loop in a private Unity
-prototype, backed by the proposed service contracts. VRChat is an independent
-integration spike, not a prerequisite for validating the core dialogue loop.
+The first increment remains a text-only, ephemeral, single-participant Unity
+prototype. Evidence-gated abstention and explicit lens selection are core
+requirements; group mediation and VRChat remain separate feasibility steps.
 See the [roadmap](../roadmap.md).

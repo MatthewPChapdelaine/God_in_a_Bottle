@@ -12,6 +12,9 @@ The Unity client owns:
 - Consent, mute, stop, clear-session, and leave controls.
 - Connection status, retry state, and a clearly identified offline fallback.
 - Mapping between Unity events and the platform-neutral contracts.
+- Explicit selection of any interpretive lens and visible response-mode,
+  evidence, and source presentation.
+- Opt-in controls before beginning a shared or mediated conversation.
 
 The client must not ship model-provider secrets, privileged service keys, or
 authoritative policy logic. Treat all client input and local state as
@@ -43,6 +46,12 @@ The first VRChat milestone is a technical feasibility spike and policy review.
 Its outcome should be recorded as an architecture decision before choosing a
 production transport.
 
+Public visibility does not grant permission to create a group dialogue or
+share one participant's input with another. In-world mediation needs a clear
+consent step, an indication of who can hear the exchange, and a way to leave
+without penalty. Do not infer an avatar's identity, belief, or emotional
+state from appearance, voice, or behavior.
+
 ## Shared adapter contract
 
 At minimum, both adapters need equivalent operations for:
@@ -51,6 +60,11 @@ At minimum, both adapters need equivalent operations for:
 - Submit one text turn and receive a response or explicit failure.
 - End or clear the session.
 - Read service availability and policy notices.
+- Select or change an interpretive lens without implying that the selection
+  changes the underlying source record.
+- Render source citations, source-only responses, and visible abstentions as
+  distinct states.
+- Join, decline, or leave group mediation explicitly.
 
 Platform adapters may omit unsupported modalities, but should not change
 meaning, safety policy, or participant disclosure. Do not expose user identity
